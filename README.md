@@ -3,6 +3,11 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Front-End+Developer;JavaScript+%7C+React+%7C+Node.js;" alt="Typing SVG"/>
 </p> 
+
+<p align="center">
+  <img src="https://github.com/niwaine-sincere.png" width="50" height="50" alt="Niwaine Sincere"/>
+</p>
+
 <p align="left">
   🚀 Front end Developer 
 </p>
@@ -147,26 +152,26 @@
 
 ## 📈 GitHub Insights
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=niwaine-sincere&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics"/>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=niwaine-sincere&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=niwaine-sincere&layout=compact&theme=tokyonight&hide_border=true" alt="Top Programming Languages"/>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-profile-trophy.vercel.app/?username=niwaine-sincere&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
 </p>
 
 
 ## 👀 Profile Visitors
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=niwaine-sincere&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
 </p>
 
