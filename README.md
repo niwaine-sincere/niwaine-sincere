@@ -6,19 +6,19 @@
 <p align="left">
   🚀 Front end Developer 
 </p>
-<p align="center">
+<p align="left">
   ⚡ Better Experience with coding
 </p>
-<p align="center">
+<p align="left">
   💻 HTML • CSS • JavaScript • React • Node.js • Java • Git
 </p>
-<p align="center">
+<p align="left">
   🌍 Passionate about solving real-world problems with technology
 </p>
-<p align="center">
+<p align="left">
   🤝 Open to collaborations and opportunities
 </p>
-<p align="center">
+<p align="left">
   🎯 Goal: To become a greater developer in away that solves real world entities.
 </p>
 
