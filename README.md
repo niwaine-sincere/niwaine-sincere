@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Front-End+Developer;JavaScript+%7C+React+%7C+Node.js;" alt="Typing SVG"/>
 </p> 
-<p> align="center">
+<p align="left">
   🚀 Front end Developer 
 </p>
 <p align="center">
@@ -43,7 +43,7 @@
   </a>
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=tokyonight&layout=compact&hide_border=true" alt="WakaTime Statistics"/>
 </p>
 
