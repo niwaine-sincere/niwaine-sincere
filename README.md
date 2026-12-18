@@ -1,14 +1,9 @@
-# 👋 Hello, I'm Niwaine Sincere
+ 👋 Hello, I'm Niwaine Sincere
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;JavaScript+%7C+React+%7C+Node.js;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions" alt="Typing SVG"/>
-</p>
-
-<p align="center">
-  <img src="https://github.com/niwaine-sincere.png" width="150" height="150" alt="Niwaine Sincere"/>
-</p>
-
-<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Front-End+Developer;JavaScript+%7C+React+%7C+Node.js;" alt="Typing SVG"/>
+</p> 
+<p> align="center">
   🚀 Front end Developer 
 </p>
 <p align="center">
@@ -24,20 +19,19 @@
   🤝 Open to collaborations and opportunities
 </p>
 <p align="center">
-  🎯 Goal: To become a skilled full-stack developer creating impactful digital solutions worldwide.
+  🎯 Goal: To become a greater developer in away that solves real world entities.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🌐 Passionate about web and mobile development.
-- 📚 Learning JavaScript, React, Node.js and MongoDB.
-- ⚡ Exploring Kotlin and modern software development technologies.
-- 💡 Interested in building responsive and user-friendly applications.
+- 🌐 Passionate about web and mobile application development.
+- 📚 Learning JavaScript, React, Node.js,python and MongoDB to perfection
+- ⚡ Exploring  modern software development technologies.
 - 🧠 Focused on improving problem-solving and programming skills.
-- 🎯 Goal: Become a professional full-stack developer.
-- 🔥 Consistency > Motivation.
+- 🔥 Consistency
+  
 
 ---
 
@@ -60,13 +54,20 @@
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> 
+  
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/> 
+  
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/> 
+  
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/> 
+  
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/> 
+  
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> 
+  
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+  
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
@@ -74,7 +75,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
 </p>
@@ -83,9 +83,13 @@
 
 <p>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 </p>
 
@@ -116,21 +120,18 @@
 
 ---
 
-## 🔥 What I'm Working On
-
-- 🚀 Building full-stack projects.
+## 🔥 What I'm Working On.
 - 🌍 Developing real-world software solutions.
-- 🎨 Improving UI/UX and responsive web design.
+- 🎨 Improving responsive web design.
 - 🧠 Practicing clean code and problem-solving.
 - 💻 Exploring modern JavaScript and React development.
-- 📱 Learning more about mobile application development.
+
 
 ---
-
 ## 🤝 Connect With Me
 
 <p>
-  <a href="mailto:phillipstnt@gmail.com">
+  <a href="mailto:niwainesincere@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/niwaine-sincere">
@@ -141,6 +142,7 @@
   </a>
 </p>
 
+📧 **Email:** niwainesincere@gmail.com
 ---
 
 ## 📈 GitHub Insights
@@ -161,17 +163,6 @@
   <img src="https://github-profile-trophy.vercel.app/?username=niwaine-sincere&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies"/>
 </p>
 
----
-
-## 🏆 Certifications
-
-### JavaScript Essentials 1
-
-<p align="center">
-  <img src="./certificates/javascript-essentials-1.png" width="80%" alt="JavaScript Essentials 1 Certificate"/>
-</p>
-
----
 
 ## 👀 Profile Visitors
 
@@ -182,9 +173,9 @@
 ---
 
 <p align="center">
-  ⭐ Code. Learn. Build. Repeat.
+  ⭐ Code. Learn. Build. Explore. Inspire.
 </p>
 
 <p align="center">
-  💚 Thanks for visiting my GitHub profile!
+  💚 Thanks for visiting my profile!
 </p>
